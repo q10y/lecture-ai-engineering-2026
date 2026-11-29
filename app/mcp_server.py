@@ -28,6 +28,7 @@ server = MCPServer(
 server.tool()(tools.search_glossary)
 
 # TODO(宿題・基礎): get_lecture_summary も公開しよう
+server.tool()(tools.get_lecture_summary) # 2026-11-30 lec06  基礎
 
 
 def main() -> None:
